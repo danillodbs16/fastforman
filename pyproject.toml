@@ -18,7 +18,7 @@ license = {text = "Creative Commons Attribution 4.0 International"}
 authors = [
     {name="Danillo Barros de Souza", email="danillo.dbs16@gmail.com"}
 ]
-requires-python = ">=3.8.5"
+requires-python = ">=3.13"
 
 dependencies = [
     "numpy",

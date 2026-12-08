@@ -38,7 +38,7 @@ Here, we provide a set-theoretical Python implementation for efficiently computi
 ## Python version:
 
 ```
-3.8.5
+3.13
 ```
 
 ## Package requirements:

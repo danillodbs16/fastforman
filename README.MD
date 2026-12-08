@@ -17,18 +17,12 @@ Here, we provide a set-theoretical Python implementation for efficiently computi
 ## Current version:
 
 ```
-0.7.0
+0.7.1
 ```
 
 ## New Features:
 
-* Added FRC computations of filtrations on Vietoris-Rips Complexes;
-* `gudhi` in no longer required for computations;
-* Faster computations and reduced memory usage;
-* Input parameters `n_neighbors` and `mapped_nodes` added for geometric simplicial complexes;
-* Fixed miscomputation of FRC filtration from verion `0.6.0` (inputs has chanded, see information bellow);
-* Generation of simplicial complex from nearest neighbors computations was removed from `fastforman.VietorisRipsComplex`;
-* Input objects has chaged for Vietoris-Rips complexes computations (e.g.,  `networkx` is no longer required).
+* Fixed issue while installing via pip
 
 **Caution: The root package structure has changed. See previous versions for comparison.**
 

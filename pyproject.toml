@@ -1,17 +1,17 @@
 [build-system]
-requires = ["setuptools>=68", "wheel", "Cython", "numpy"]
+requires = ["setuptools>=68", "wheel", "Cython>=3.0"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-package-dir = {"" = "codes/0.7.0"}
+package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
-where = ["codes/0.7.0"]
+where = ["src"]
 include = ["fastforman*"]
 
 [project]
 name = "fastforman"
-version = "0.7.0"
+version = "0.7.1"
 description = "Fast computation of Forman-Ricci curvature on Vietoris-Rips complexes"
 readme = "README.md"
 license = {text = "Creative Commons Attribution 4.0 International"}
@@ -24,6 +24,5 @@ dependencies = [
     "numpy",
     "scipy",
     "networkx",
-    "scikit-learn",
-    "cython"
+    "scikit-learn"
 ]

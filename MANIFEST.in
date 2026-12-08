@@ -1,0 +1,3 @@
+recursive-include src *.pyx
+global-exclude *.c
+global-exclude *-checkpoint.pyx
